@@ -6,7 +6,7 @@ Sou estudante de Ciências Atuariais na Universidade Federal do Rio Grande do No
 
 Depois de anos na carreira militar, estou em busca de novas perspectivas no mundo acadêmico e profissional. Estou disposto a abrir mão do conforto e da estabilidade do serviço público para crescer na atuária, na pesquisa e na análise de dados.
 
-Também sou fundador da **Bonfim Soluções**, minha empresa de soluções digitais, que desenvolve sites, sistemas de agendamento e ferramentas de gestão para pequenos negócios e corretoras de seguros. E criei o **Neto de Aluguel**, aplicativo Android para contratação de serviços de apoio, com pagamentos, mapa e mensagens.
+Também sou fundador da **Bonfim Soluções**, minha empresa de soluções digitais, que desenvolve sites, sistemas de agendamento e ferramentas de gestão para pequenos negócios e corretoras de seguros. E criei o **Neto de Aluguel**, plataforma que conecta quem precisa de apoio no dia a dia a quem pode oferecer, com aplicativo Android em desenvolvimento ([site institucional](https://neto-de-aluguel-apoiadores.vercel.app)).
 
 ## O que eu faço
 
@@ -23,7 +23,7 @@ Também sou fundador da **Bonfim Soluções**, minha empresa de soluções digit
 | Competição de Casos ASNA 2026 | Modelo de mortalidade de cinco anos com validação cruzada, relatório metodológico em português e resumo técnico em inglês | R |
 | [Atlas Atuarial](https://atlas-atuarial-preview.vercel.app) | Plataforma de precificação e simulação de cenários para pequenas corretoras e microsseguradoras | Python, Next.js |
 | [Análise de carteira de seguros](https://github.com/bnfim/analise-carteira-seguros) | Integração de bases de clientes, apólices e sinistros, com indicadores e relatório analítico | R, R Markdown, ggplot2 |
-| Neto de Aluguel | Aplicativo Android de contratação de serviços de apoio, com pagamentos, mapa e mensagens | React Native, TypeScript, Supabase |
+| [Neto de Aluguel](https://neto-de-aluguel-apoiadores.vercel.app) | Plataforma que conecta quem precisa de apoio no dia a dia a quem pode oferecer; aplicativo Android em desenvolvimento | React Native, TypeScript, Supabase |
 | Sistemas para empresas e corretoras de seguros | Gestão, relatórios e relacionamento com clientes | Next.js, React, TypeScript |
 
 Os projetos sem link têm repositório privado. Posso apresentar o código e os relatórios mediante solicitação.
