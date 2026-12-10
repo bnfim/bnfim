@@ -1,12 +1,12 @@
 # Patrick Bonfim
 
-**Estudante de Ciências Atuariais · Pesquisador · Militar de carreira · Fundador da Bonfim Soluções**
+**Estudante de Ciências Atuariais · Pesquisador · Militar de carreira · Fundador da Bonfim Soluções e do Aplicativo Neto de Aluguel**
 
-Sou estudante de Ciências Atuariais na Universidade Federal do Rio Grande do Norte e 3º Sargento do Exército Brasileiro desde 2020. Gosto de entender risco a fundo: mortalidade, precificação, carteiras de seguros e os dados que sustentam cada decisão.
+Sou estudante de Ciências Atuariais na Universidade Federal do Rio Grande do Norte e 3º Sargento de carreira do Exército Brasileiro desde 2020. Gosto de entender risco a fundo: mortalidade, seus fatores agregados e sociais, precificação, carteiras de seguros e os dados que sustentam cada decisão.
 
 Depois de anos na carreira militar, estou em busca de novas perspectivas no mundo acadêmico e profissional. Estou disposto a abrir mão do conforto e da estabilidade do serviço público para crescer na atuária, na pesquisa e na análise de dados.
 
-Também sou fundador da **Bonfim Soluções**, minha empresa de soluções digitais: sites, sistemas de agendamento e ferramentas de gestão para pequenos negócios e corretoras de seguros.
+Também sou fundador da **Bonfim Soluções**, minha empresa de soluções digitais: sites, sistemas de agendamento e ferramentas de gestão para pequenos negócios e corretoras de seguros e do Aplicativo Neto de Aluguel 
 
 ## O que eu faço
 
@@ -22,9 +22,9 @@ Também sou fundador da **Bonfim Soluções**, minha empresa de soluções digit
 | Competição de Casos ASNA 2026 | Modelo de mortalidade de cinco anos com validação cruzada, relatório metodológico em português e resumo técnico em inglês | R |
 | Atlas Atuarial | Plataforma de precificação e simulação de cenários para pequenas corretoras e microsseguradoras ([prévia](https://atlas-atuarial-preview.vercel.app)) | Python, Next.js |
 | Análise de carteira de seguros | Integração de bases de clientes, apólices e sinistros, com indicadores e relatório analítico | R, R Markdown, ggplot2 |
-| Sistemas para corretoras de seguros | Gestão, relatórios e relacionamento com clientes para corretoras | Next.js, React, TypeScript |
+| Sistemas para empresas, corretoras de seguros | Gestão, relatórios e relacionamento com clientes para corretoras | Next.js, React, TypeScript |
 
-Os repositórios desses projetos são privados. Posso apresentar o código e os relatórios mediante solicitação.
+Os repositórios de alguns desses projetos são privados. Posso apresentar o código e os relatórios mediante solicitação.
 
 ## Formação e certificações
 
