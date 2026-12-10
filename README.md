@@ -38,4 +38,4 @@ Os projetos sem link têm repositório privado. Posso apresentar o código e os 
 
 ## Contato
 
-[LinkedIn](https://www.linkedin.com/in/patrick-bonfim-016249171) · patrick.data.bonfim@gmail.com
+[LinkedIn](https://www.linkedin.com/in/patrick-bonfim-016249171) · patrick.bonfim.data@gmail.com
