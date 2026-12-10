@@ -22,7 +22,7 @@ Também sou fundador da **Bonfim Soluções**, minha empresa de soluções digit
 |---|---|---|
 | [Competição de Casos ASNA 2026](https://github.com/bnfim/asna-case-competition) | Modelo de mortalidade de cinco anos com validação cruzada, relatório metodológico em português e resumo técnico em inglês | R |
 | [Atlas Atuarial](https://atlas-atuarial-preview.vercel.app) | Plataforma de precificação e simulação de cenários para pequenas corretoras e microsseguradoras | Python, Next.js |
-| Análise de carteira de seguros | Integração de bases de clientes, apólices e sinistros, com indicadores e relatório analítico | R, R Markdown, ggplot2 |
+| [Análise de carteira de seguros](https://github.com/bnfim/analise-carteira-seguros) | Integração de bases de clientes, apólices e sinistros, com indicadores e relatório analítico | R, R Markdown, ggplot2 |
 | Neto de Aluguel | Aplicativo Android de contratação de serviços de apoio, com pagamentos, mapa e mensagens | React Native, TypeScript, Supabase |
 | Sistemas para empresas e corretoras de seguros | Gestão, relatórios e relacionamento com clientes | Next.js, React, TypeScript |
 
